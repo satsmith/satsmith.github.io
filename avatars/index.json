@@ -1,0 +1,2667 @@
+{
+ "name": "The Forge Pack",
+ "creator": "SatSmith",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "avatars": [
+  {
+   "slug": "hammer-and-pick-badge",
+   "title": "Hammer and Pick Badge",
+   "description": "A green circuit board disc with a gold edge of half-cut holes carries a crossed hammer and pick, printed in white within a thin ring. The crossed hammer and pick is the old sign of mining, still used on maps to mark a mine. Here it sits on green solder mask, the coating that protects a board's copper.",
+   "alt": "A white crossed hammer and pick on a gold-edged green circuit board",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "mining-hardware",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "green",
+    "gold"
+   ],
+   "palette": [
+    "#2A8951",
+    "#0D1117",
+    "#155A34",
+    "#EEEFE2",
+    "#62AE7A"
+   ],
+   "page": "https://satsmith.github.io/avatars/hammer-and-pick-badge/",
+   "svg": "https://satsmith.github.io/avatars/svg/hammer-and-pick-badge-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/hammer-and-pick-badge-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/hammer-and-pick-badge-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Hammer and Pick Badge” avatar by SatSmith — https://satsmith.github.io/avatars/hammer-and-pick-badge/ — CC BY 4.0"
+  },
+  {
+   "slug": "forge-mouth",
+   "title": "Forge Mouth",
+   "description": "A bright white Bitcoin symbol glows in the arched mouth of a brick forge, above a row of coals, with sparks drifting up the dark wall. At the forge, white is the hottest color, the heat at which two pieces of iron can be welded into one. The glowing arch keeps its shape at small sizes, so it suits a Nostr or Telegram profile picture.",
+   "alt": "A white Bitcoin symbol glowing inside an arched brick forge above coals",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "orange",
+    "dark"
+   ],
+   "palette": [
+    "#3F1F13",
+    "#E89556",
+    "#22120C",
+    "#6E2C13"
+   ],
+   "page": "https://satsmith.github.io/avatars/forge-mouth/",
+   "svg": "https://satsmith.github.io/avatars/svg/forge-mouth-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/forge-mouth-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/forge-mouth-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Forge Mouth” avatar by SatSmith — https://satsmith.github.io/avatars/forge-mouth/ — CC BY 4.0"
+  },
+  {
+   "slug": "spectrum-anvil",
+   "title": "Spectrum Anvil",
+   "description": "A black anvil and Bitcoin symbol stand out against a full spectrum of light, from violet to deep red, crossed by thin dark lines. The look comes from a spectrograph plate, where dark absorption lines in starlight reveal which elements a star contains. With such a strong silhouette, it holds up at the smallest sizes.",
+   "alt": "A black anvil and Bitcoin symbol silhouetted against a rainbow spectrum with dark lines",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "science-and-space",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "rainbow",
+    "dark"
+   ],
+   "palette": [
+    "#1055A7",
+    "#0E0B10",
+    "#B70F00",
+    "#A7500F",
+    "#161368"
+   ],
+   "page": "https://satsmith.github.io/avatars/spectrum-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/spectrum-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/spectrum-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/spectrum-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Spectrum Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/spectrum-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "steel-anvil-inlay",
+   "title": "Steel Anvil Inlay",
+   "description": "A pale steel anvil, lit from above, stands on deep navy with an orange Bitcoin symbol inlaid just below its face, glowing as if fresh from the fire. Inlay is a classic metalwork technique: a channel is cut into the steel, and a softer metal is hammered in to fill it.",
+   "alt": "A steel anvil on deep navy with a glowing orange Bitcoin symbol inlaid",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#142439",
+    "#C4AF98",
+    "#303F52"
+   ],
+   "page": "https://satsmith.github.io/avatars/steel-anvil-inlay/",
+   "svg": "https://satsmith.github.io/avatars/svg/steel-anvil-inlay-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/steel-anvil-inlay-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/steel-anvil-inlay-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Steel Anvil Inlay” avatar by SatSmith — https://satsmith.github.io/avatars/steel-anvil-inlay/ — CC BY 4.0"
+  },
+  {
+   "slug": "repousse-copper",
+   "title": "Repoussé Copper",
+   "description": "A pale copper Bitcoin symbol stands up from a sheet of darker copper, covered all over in small hammer dimples. This is repoussé, a metalwork technique in which the sheet is hammered from the back so the shape rises in relief on the front. At small sizes the textured copper softens into a warm, even ground behind the sign.",
+   "alt": "A raised pale copper Bitcoin symbol on a sheet covered in hammer marks",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools",
+    "art-styles"
+   ],
+   "colors": [
+    "orange"
+   ],
+   "palette": [
+    "#A25B2E",
+    "#7E3E18",
+    "#DE945B"
+   ],
+   "page": "https://satsmith.github.io/avatars/repousse-copper/",
+   "svg": "https://satsmith.github.io/avatars/svg/repousse-copper-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/repousse-copper-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/repousse-copper-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Repoussé Copper” avatar by SatSmith — https://satsmith.github.io/avatars/repousse-copper/ — CC BY 4.0"
+  },
+  {
+   "slug": "swiss-grid-poster",
+   "title": "Swiss Grid Poster",
+   "description": "A flat black hammer swings along a 45-degree diagonal across an orange poster, past a white disc holding a black Bitcoin symbol. Thin grid lines and three bars standing in for type follow Swiss poster rules: a strict grid, flush-left text and one strong diagonal. The bold shapes stay clear down to the size of a GitHub or Nostr avatar.",
+   "alt": "A black diagonal hammer, a white Bitcoin disc and text bars on an orange grid",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "orange"
+   ],
+   "palette": [
+    "#F7931A",
+    "#402C14",
+    "#FAD6A9"
+   ],
+   "page": "https://satsmith.github.io/avatars/swiss-grid-poster/",
+   "svg": "https://satsmith.github.io/avatars/svg/swiss-grid-poster-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/swiss-grid-poster-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/swiss-grid-poster-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Swiss Grid Poster” avatar by SatSmith — https://satsmith.github.io/avatars/swiss-grid-poster/ — CC BY 4.0"
+  },
+  {
+   "slug": "hashrate-anvil",
+   "title": "Hashrate Anvil",
+   "description": "An anvil is drawn entirely from slim orange bars, like a bar chart, on a dark grid, with a pale trend line along its top. Hash rate counts how many guesses miners make each second in the search for the next block, and its charts look much like this. At small sizes the bars merge into one solid anvil.",
+   "alt": "An orange anvil built from thin vertical bars, like a chart, on a dark grid",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "money-and-markets"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#121A22",
+    "#CE9A44",
+    "#393126"
+   ],
+   "page": "https://satsmith.github.io/avatars/hashrate-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/hashrate-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/hashrate-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/hashrate-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Hashrate Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/hashrate-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "terminal-block-cursor",
+   "title": "Terminal Block Cursor",
+   "description": "A green chevron sits at the start of a command line, followed by an orange block cursor with a black Bitcoin symbol inside and a soft glow around it. When a block cursor rests on a character, the terminal swaps its two colors, a trick known as reverse video, so the symbol shows dark on orange. Two bold shapes keep it sharp even in a crowded chat list.",
+   "alt": "A green chevron and an orange block cursor holding a black Bitcoin symbol",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#111419",
+    "#BDAC3C",
+    "#372B1B"
+   ],
+   "page": "https://satsmith.github.io/avatars/terminal-block-cursor/",
+   "svg": "https://satsmith.github.io/avatars/svg/terminal-block-cursor-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/terminal-block-cursor-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/terminal-block-cursor-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Terminal Block Cursor” avatar by SatSmith — https://satsmith.github.io/avatars/terminal-block-cursor/ — CC BY 4.0"
+  },
+  {
+   "slug": "synthwave-sunset-anvil",
+   "title": "Synthwave Sunset Anvil",
+   "description": "A black anvil with a cyan rim light stands on a magenta neon grid, in front of a huge striped sun that carries a dark Bitcoin symbol. The purple sky, banded sun and endless grid come straight from synthwave, the retro style of night drives and arcade cabinets. Its bold shapes hold together at small sizes, which suits a profile picture.",
+   "alt": "A black anvil on a neon grid before a striped sun bearing a Bitcoin symbol",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "purple",
+    "orange"
+   ],
+   "palette": [
+    "#601965",
+    "#120329",
+    "#B35082",
+    "#982A7F",
+    "#E3C66C"
+   ],
+   "page": "https://satsmith.github.io/avatars/synthwave-sunset-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/synthwave-sunset-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/synthwave-sunset-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/synthwave-sunset-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Synthwave Sunset Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/synthwave-sunset-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "serif-s-monogram",
+   "title": "Serif S Monogram",
+   "description": "A bold black serif S sits on warm cream paper, with a small orange Bitcoin coin in place of a full stop. The type has the look of a printed research paper, a nod to the nine-page white paper that started Bitcoin. Read it as an S for sats, or for Satoshi.",
+   "alt": "A bold black serif S on cream paper with a small orange Bitcoin coin",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "monograms"
+   ],
+   "colors": [
+    "cream"
+   ],
+   "palette": [
+    "#F7F0E2",
+    "#201B14",
+    "#ECDBC1"
+   ],
+   "page": "https://satsmith.github.io/avatars/serif-s-monogram/",
+   "svg": "https://satsmith.github.io/avatars/svg/serif-s-monogram-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/serif-s-monogram-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/serif-s-monogram-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Serif S Monogram” avatar by SatSmith — https://satsmith.github.io/avatars/serif-s-monogram/ — CC BY 4.0"
+  },
+  {
+   "slug": "gold-proof-medal",
+   "title": "Gold Proof Medal",
+   "description": "A gold medal rests on deep burgundy, with a beaded border, a dark mirror-like field and a frosted gold hammer and Bitcoin symbol standing out in relief. Proof coins are struck from specially prepared dies that give exactly this contrast of mirror field and frosted relief, so the medal doubles as a nod to proof of work. Its gold ring and diagonal hammer stay clear when small.",
+   "alt": "A gold medal with a raised hammer and Bitcoin symbol on deep burgundy",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "gold",
+    "red"
+   ],
+   "palette": [
+    "#3F0A1B",
+    "#322109",
+    "#D2B164",
+    "#6A4E1E"
+   ],
+   "page": "https://satsmith.github.io/avatars/gold-proof-medal/",
+   "svg": "https://satsmith.github.io/avatars/svg/gold-proof-medal-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/gold-proof-medal-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/gold-proof-medal-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Gold Proof Medal” avatar by SatSmith — https://satsmith.github.io/avatars/gold-proof-medal/ — CC BY 4.0"
+  },
+  {
+   "slug": "low-poly-anvil",
+   "title": "Low Poly Anvil",
+   "description": "An anvil made of flat triangles glows like steel fresh from the fire, hot yellow on top and deep crimson at the foot. A white Bitcoin symbol floats above it on a dark indigo field cut into the same facets. Low-poly art builds every shape from flat-shaded triangles, the way early 3D games did.",
+   "alt": "A low-poly anvil shading from yellow to crimson under a white Bitcoin symbol",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "purple",
+    "orange"
+   ],
+   "palette": [
+    "#33204F",
+    "#1A1440",
+    "#E8A854",
+    "#582F4E"
+   ],
+   "page": "https://satsmith.github.io/avatars/low-poly-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/low-poly-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/low-poly-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/low-poly-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Low Poly Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/low-poly-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "sigmoid-sun",
+   "title": "Sigmoid Sun",
+   "description": "A white-hot S glows across the mottled orange face of the sun, with small loops of plasma arching from its edge against a starry black sky. Astronomers really do see S-shaped structures like this on the sun, called sigmoids, and they often appear before a flare. With no coin symbol, it makes a bold S monogram that anyone can use.",
+   "alt": "A white-hot S glowing across an orange sun in a starry black sky",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "science-and-space",
+    "monograms"
+   ],
+   "colors": [
+    "orange",
+    "dark"
+   ],
+   "palette": [
+    "#06040C",
+    "#F9A84B",
+    "#E65F16",
+    "#22100D",
+    "#FEE7B5"
+   ],
+   "page": "https://satsmith.github.io/avatars/sigmoid-sun/",
+   "svg": "https://satsmith.github.io/avatars/svg/sigmoid-sun-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/sigmoid-sun-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/sigmoid-sun-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Sigmoid Sun” avatar by SatSmith — https://satsmith.github.io/avatars/sigmoid-sun/ — CC BY 4.0"
+  },
+  {
+   "slug": "hammer-and-coin",
+   "title": "Hammer and Coin",
+   "description": "A steel hammer with a wooden handle strikes the edge of a glowing orange Bitcoin coin, and sparks fly from the blow. Before coin presses, coins were made by hand: a blank disc was set between two dies and struck with a hammer. The bold shapes read well even as a tiny chat icon.",
+   "alt": "A steel hammer strikes the edge of an orange Bitcoin coin, throwing sparks",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools",
+    "money-and-markets"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#15110E",
+    "#F08E19",
+    "#3A2411",
+    "#F1B163"
+   ],
+   "page": "https://satsmith.github.io/avatars/hammer-and-coin/",
+   "svg": "https://satsmith.github.io/avatars/svg/hammer-and-coin-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/hammer-and-coin-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/hammer-and-coin-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Hammer and Coin” avatar by SatSmith — https://satsmith.github.io/avatars/hammer-and-coin/ — CC BY 4.0"
+  },
+  {
+   "slug": "heatsink-hammer",
+   "title": "Heatsink Hammer",
+   "description": "This hammer has a head made of thin aluminum fins and a handle made of two copper heat pipes, joined in a U at the bottom. It is built like a tower cooler: the pipes draw heat from a glowing copper plate up into the fins, where moving air carries it off.",
+   "alt": "A hammer with a head of aluminum fins and a copper heat-pipe handle, on blue",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "mining-hardware",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "blue",
+    "orange"
+   ],
+   "palette": [
+    "#123457",
+    "#B3A49A",
+    "#0A233E",
+    "#5A565B"
+   ],
+   "page": "https://satsmith.github.io/avatars/heatsink-hammer/",
+   "svg": "https://satsmith.github.io/avatars/svg/heatsink-hammer-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/heatsink-hammer-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/heatsink-hammer-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Heatsink Hammer” avatar by SatSmith — https://satsmith.github.io/avatars/heatsink-hammer/ — CC BY 4.0"
+  },
+  {
+   "slug": "steam-quench",
+   "title": "Steam Quench",
+   "description": "A tilted Bitcoin symbol sinks halfway into dark teal water, glowing orange above the surface and cooled to steel blue below, while steam rises beside it. Quenching, the sudden cooling that hardens hot steel, makes a fitting picture for hard money. The two-tone sign still reads clearly as a tiny icon.",
+   "alt": "A Bitcoin symbol half under water, glowing orange above and steel blue below",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "orange",
+    "teal"
+   ],
+   "palette": [
+    "#201916",
+    "#0C3D4E",
+    "#CAB485",
+    "#78715B",
+    "#32494A"
+   ],
+   "page": "https://satsmith.github.io/avatars/steam-quench/",
+   "svg": "https://satsmith.github.io/avatars/svg/steam-quench-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/steam-quench-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/steam-quench-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Steam Quench” avatar by SatSmith — https://satsmith.github.io/avatars/steam-quench/ — CC BY 4.0"
+  },
+  {
+   "slug": "bauhaus-anvil",
+   "title": "Bauhaus Anvil",
+   "description": "An anvil is assembled from flat shapes on cream: a yellow triangle horn, a red face, a black waist and a blue foot on a thin black line, under an orange Bitcoin coin. It follows the Bauhaus idea of building everything from a few basic shapes and strong primary colors, with the coin as the circle. The bold blocks read clearly at any size.",
+   "alt": "An anvil of yellow, red, black and blue blocks beneath an orange Bitcoin coin",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "cream",
+    "red"
+   ],
+   "palette": [
+    "#F0E7D4",
+    "#722732",
+    "#CA934A",
+    "#EDD5A4"
+   ],
+   "page": "https://satsmith.github.io/avatars/bauhaus-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/bauhaus-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/bauhaus-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/bauhaus-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Bauhaus Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/bauhaus-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "ascii-art-anvil",
+   "title": "ASCII Art Anvil",
+   "description": "An anvil built from rows of green characters, hash marks, equals signs and slashes, glows on a near-black screen under an orange Bitcoin symbol. A small chevron and a block cursor sit at the top left, ready for the next command. Text art like this began on typewriters and line printers, which could only make characters.",
+   "alt": "An anvil drawn in green ASCII characters under a glowing orange Bitcoin symbol",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "code-and-terminal",
+    "retro-tech",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "green"
+   ],
+   "palette": [
+    "#08160F",
+    "#6EA56B",
+    "#253B21"
+   ],
+   "page": "https://satsmith.github.io/avatars/ascii-art-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/ascii-art-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/ascii-art-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/ascii-art-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“ASCII Art Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/ascii-art-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "etched-chip",
+   "title": "Etched Chip",
+   "description": "A black square chip sits on bright orange, with silver pads along each side and a gray Bitcoin symbol etched into its top. Real chips are marked on top by laser, and a small dimple in one corner shows where pin 1 is, so the part goes on the board facing the right way. The strong contrast keeps it sharp at small sizes.",
+   "alt": "A black square chip etched with a gray Bitcoin symbol on bright orange",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "mining-hardware"
+   ],
+   "colors": [
+    "orange",
+    "dark"
+   ],
+   "palette": [
+    "#1C1D20",
+    "#F7941C",
+    "#E49F4C",
+    "#815929"
+   ],
+   "page": "https://satsmith.github.io/avatars/etched-chip/",
+   "svg": "https://satsmith.github.io/avatars/svg/etched-chip-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/etched-chip-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/etched-chip-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Etched Chip” avatar by SatSmith — https://satsmith.github.io/avatars/etched-chip/ — CC BY 4.0"
+  },
+  {
+   "slug": "copyleft-horseshoe",
+   "title": "Copyleft Horseshoe",
+   "description": "An orange horseshoe with a groove and six nail holes opens to the left inside a thick white ring on a rich blue field. Facing this way, it forms the copyleft sign, a reversed C in a circle, used for licenses that let anyone change and share a work if they pass the same freedom on. Its flat shapes stay bold at any size.",
+   "alt": "An orange horseshoe opening left inside a white ring on blue, like the copyleft sign",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "blue",
+    "orange"
+   ],
+   "palette": [
+    "#1F4C9E",
+    "#ECDCC9",
+    "#6D6D87"
+   ],
+   "page": "https://satsmith.github.io/avatars/copyleft-horseshoe/",
+   "svg": "https://satsmith.github.io/avatars/svg/copyleft-horseshoe-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/copyleft-horseshoe-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/copyleft-horseshoe-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Copyleft Horseshoe” avatar by SatSmith — https://satsmith.github.io/avatars/copyleft-horseshoe/ — CC BY 4.0"
+  },
+  {
+   "slug": "telemetry-anvil",
+   "title": "Telemetry Anvil",
+   "description": "On a dark navy dashboard titled with a small white Bitcoin symbol, one glowing orange line leaves its jittery baseline to trace an anvil, and a white dot marks the live reading. Anyone who watches mining dashboards knows the moment a single trace breaks away from the noise. On a GitHub profile, the bright outline holds up even at small sizes.",
+   "alt": "A glowing orange line traces an anvil outline across a dark blue dashboard grid",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "code-and-terminal",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0D1829",
+    "#96703A"
+   ],
+   "page": "https://satsmith.github.io/avatars/telemetry-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/telemetry-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/telemetry-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/telemetry-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Telemetry Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/telemetry-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "frosted-glass-anvil",
+   "title": "Frosted Glass Anvil",
+   "description": "A pale anvil of frosted glass, edged in white, stands before soft glowing blobs of orange, pink, cyan and violet, with a white Bitcoin symbol above it. The look borrows from frosted-glass app screens, where blurred color shows through a translucent panel. A tool you can see straight through makes a gentle picture of open hardware.",
+   "alt": "A frosted glass anvil and white Bitcoin symbol over soft orange, pink and cyan glows",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "rainbow",
+    "purple"
+   ],
+   "palette": [
+    "#ECC9D2",
+    "#4D3D7F",
+    "#492076",
+    "#E38B4B",
+    "#C32675"
+   ],
+   "page": "https://satsmith.github.io/avatars/frosted-glass-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/frosted-glass-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/frosted-glass-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/frosted-glass-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Frosted Glass Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/frosted-glass-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "lightning-hammer",
+   "title": "Lightning Hammer",
+   "description": "A polished steel hammer head sits on a handle shaped like a glowing yellow lightning bolt, against deep violet. The bolt is a nod to the Lightning Network, where small payments move in seconds. Since it carries no coin symbol, it also suits Nostr, where Lightning tips are called zaps.",
+   "alt": "A steel hammer head with a yellow lightning bolt for a handle, on violet",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "money-and-markets"
+   ],
+   "colors": [
+    "purple",
+    "gold"
+   ],
+   "palette": [
+    "#30157A",
+    "#DDD0AF",
+    "#210E5B"
+   ],
+   "page": "https://satsmith.github.io/avatars/lightning-hammer/",
+   "svg": "https://satsmith.github.io/avatars/svg/lightning-hammer-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/lightning-hammer-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/lightning-hammer-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Lightning Hammer” avatar by SatSmith — https://satsmith.github.io/avatars/lightning-hammer/ — CC BY 4.0"
+  },
+  {
+   "slug": "circuit-board-layers",
+   "title": "Circuit Board Layers",
+   "description": "A blue hammer crosses a red anvil on black, the shared area turning magenta, inside a thin yellow outline of the board marked with drill holes and small crosses. It mimics a circuit board viewer, which gives each copper layer its own color so engineers can check them before anything is made.",
+   "alt": "A blue hammer crossing a red anvil, overlapping in magenta, inside a yellow board outline",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "mining-hardware"
+   ],
+   "colors": [
+    "dark",
+    "red"
+   ],
+   "palette": [
+    "#050505",
+    "#9C4F74",
+    "#34120F"
+   ],
+   "page": "https://satsmith.github.io/avatars/circuit-board-layers/",
+   "svg": "https://satsmith.github.io/avatars/svg/circuit-board-layers-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/circuit-board-layers-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/circuit-board-layers-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Circuit Board Layers” avatar by SatSmith — https://satsmith.github.io/avatars/circuit-board-layers/ — CC BY 4.0"
+  },
+  {
+   "slug": "anvil-in-orbit",
+   "title": "Anvil in Orbit",
+   "description": "An orange anvil stands in starry deep-blue space inside a tilted pale-blue orbit, and a glowing Bitcoin coin rides the ring like a satellite. It is laid out like an orbital mechanics diagram, down to the dashed line of apsides that joins the orbit's nearest and farthest points, each marked with a white dot.",
+   "alt": "An orange anvil inside a tilted pale-blue orbit, with a Bitcoin coin riding the ring",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "science-and-space",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "blue",
+    "orange"
+   ],
+   "palette": [
+    "#1B2274",
+    "#121855",
+    "#D7AC70",
+    "#383576"
+   ],
+   "page": "https://satsmith.github.io/avatars/anvil-in-orbit/",
+   "svg": "https://satsmith.github.io/avatars/svg/anvil-in-orbit-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/anvil-in-orbit-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/anvil-in-orbit-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Anvil in Orbit” avatar by SatSmith — https://satsmith.github.io/avatars/anvil-in-orbit/ — CC BY 4.0"
+  },
+  {
+   "slug": "isometric-home-miner",
+   "title": "Isometric Home Miner",
+   "description": "An isometric home miner sits on a blue tile: a green circuit board with gold pins, a finned heat sink and a fan with an orange hub. An orange Bitcoin coin floats above it, the reward for its work. Isometric drawing keeps parallel edges parallel, with no vanishing point, so the build reads like a clean assembly diagram.",
+   "alt": "An isometric green circuit board with a fan-cooled heat sink, under a floating Bitcoin coin",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "mining-hardware",
+    "art-styles"
+   ],
+   "colors": [
+    "blue",
+    "green"
+   ],
+   "palette": [
+    "#113261",
+    "#1D4E88",
+    "#8B9B7F"
+   ],
+   "page": "https://satsmith.github.io/avatars/isometric-home-miner/",
+   "svg": "https://satsmith.github.io/avatars/svg/isometric-home-miner-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/isometric-home-miner-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/isometric-home-miner-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Isometric Home Miner” avatar by SatSmith — https://satsmith.github.io/avatars/isometric-home-miner/ — CC BY 4.0"
+  },
+  {
+   "slug": "thunderstorm-anvil",
+   "title": "Thunderstorm Anvil",
+   "description": "A white lightning bolt drops from purple storm clouds onto the face of a dark steel anvil, and orange sparks burst from the point of impact. An orange Bitcoin symbol is marked on the anvil's side. It pictures raw energy put to work, which is what mining does when it turns electricity into proof of work.",
+   "alt": "Lightning strikes a Bitcoin-marked anvil in a burst of sparks under purple clouds",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools",
+    "science-and-space"
+   ],
+   "colors": [
+    "purple"
+   ],
+   "palette": [
+    "#281659",
+    "#4A3F82",
+    "#130B2E",
+    "#372D69",
+    "#9D8391"
+   ],
+   "page": "https://satsmith.github.io/avatars/thunderstorm-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/thunderstorm-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/thunderstorm-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/thunderstorm-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Thunderstorm Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/thunderstorm-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "chip-and-hammer",
+   "title": "Chip and Hammer",
+   "description": "A white hammer lies across an orange chip lined with short gray pins, set on deep navy. Mining chips are made for one job, running the same hash function over and over, much as a hammer is made for striking. Its flat shapes stay crisp when small, which makes it a good GitHub or Telegram profile picture.",
+   "alt": "A white hammer laid over an orange computer chip with gray pins, on navy",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "mining-hardware",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0F1720",
+    "#D47708",
+    "#E59E45",
+    "#FFFFFF",
+    "#E1E3E6"
+   ],
+   "page": "https://satsmith.github.io/avatars/chip-and-hammer/",
+   "svg": "https://satsmith.github.io/avatars/svg/chip-and-hammer-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/chip-and-hammer-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/chip-and-hammer-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Chip and Hammer” avatar by SatSmith — https://satsmith.github.io/avatars/chip-and-hammer/ — CC BY 4.0"
+  },
+  {
+   "slug": "copper-fork",
+   "title": "Copper Fork",
+   "description": "A thick copper trace splits into a Y and ends in three plated holes, over a dark board laced with faint traces. It is the fork sign of open source, for copying a project and taking it somewhere new, laid out like a real circuit with 45-degree bends. Without a coin symbol, it suits a developer on any chain.",
+   "alt": "A copper Y-shaped trace with three ringed pads on a dark circuit board",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "code-and-terminal",
+    "mining-hardware"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#111713",
+    "#AC6431"
+   ],
+   "page": "https://satsmith.github.io/avatars/copper-fork/",
+   "svg": "https://satsmith.github.io/avatars/svg/copper-fork-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/copper-fork-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/copper-fork-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Copper Fork” avatar by SatSmith — https://satsmith.github.io/avatars/copper-fork/ — CC BY 4.0"
+  },
+  {
+   "slug": "man-page-monogram",
+   "title": "Man Page Monogram",
+   "description": "Rows of gray and white bars stand in for the text of a terminal manual page, and a large orange S runs down through them, striped where it crosses each line. Pagers mark search matches in reverse video, and here the highlighted lines form a monogram anyone can use: an S for sats, or for Satoshi.",
+   "alt": "A large orange S striped across gray and white lines of terminal text",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "code-and-terminal",
+    "monograms"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0F1216",
+    "#B17A38",
+    "#382F27"
+   ],
+   "page": "https://satsmith.github.io/avatars/man-page-monogram/",
+   "svg": "https://satsmith.github.io/avatars/svg/man-page-monogram-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/man-page-monogram-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/man-page-monogram-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Man Page Monogram” avatar by SatSmith — https://satsmith.github.io/avatars/man-page-monogram/ — CC BY 4.0"
+  },
+  {
+   "slug": "dot-matrix-pickaxe",
+   "title": "Dot Matrix Pickaxe",
+   "description": "A pickaxe lights up in bright aqua dots on a dark dot-matrix display, with a small amber Bitcoin symbol below and a fine mesh over the screen. Vacuum fluorescent displays, once common on cash registers, car dashboards and stereo decks, glow just like this, with phosphor dots shining through a thin wire grid. The pick stays bold as a small profile picture.",
+   "alt": "A pickaxe in glowing aqua dots above an amber Bitcoin symbol on a dark display",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "retro-tech",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "teal"
+   ],
+   "palette": [
+    "#0C2F29",
+    "#031512",
+    "#377869"
+   ],
+   "page": "https://satsmith.github.io/avatars/dot-matrix-pickaxe/",
+   "svg": "https://satsmith.github.io/avatars/svg/dot-matrix-pickaxe-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/dot-matrix-pickaxe-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/dot-matrix-pickaxe-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Dot Matrix Pickaxe” avatar by SatSmith — https://satsmith.github.io/avatars/dot-matrix-pickaxe/ — CC BY 4.0"
+  },
+  {
+   "slug": "brutalist-chain-link",
+   "title": "Brutalist Chain Link",
+   "description": "A chain runs corner to corner across hot pink: one orange link seen face-on holds a white Bitcoin symbol, flanked by two white links seen edge-on. Thick black outlines and hard offset shadows give it the loud, flat look of neo-brutalist websites. It reads three ways at once, as a forged chain, a blockchain and a web link.",
+   "alt": "An orange chain link with a white Bitcoin symbol, between white links on hot pink",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "pink",
+    "orange"
+   ],
+   "palette": [
+    "#FF90E8",
+    "#0C0D0D",
+    "#F59069",
+    "#F7E4D4",
+    "#AC6782"
+   ],
+   "page": "https://satsmith.github.io/avatars/brutalist-chain-link/",
+   "svg": "https://satsmith.github.io/avatars/svg/brutalist-chain-link-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/brutalist-chain-link-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/brutalist-chain-link-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Brutalist Chain Link” avatar by SatSmith — https://satsmith.github.io/avatars/brutalist-chain-link/ — CC BY 4.0"
+  },
+  {
+   "slug": "glowing-radiator",
+   "title": "Glowing Radiator",
+   "description": "A cast-iron column radiator glows orange against a teal striped wall, with wavy heat lines rising above it. An orange Bitcoin coin sits in its middle like a maker's badge. Nearly every watt a miner draws turns into heat, so some people mine at home and let the warmth heat a room.",
+   "alt": "A glowing orange column radiator with a Bitcoin badge and rising heat waves",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "home-and-energy",
+    "mining-hardware"
+   ],
+   "colors": [
+    "teal",
+    "orange"
+   ],
+   "palette": [
+    "#0F5561",
+    "#E5A241",
+    "#6B391C",
+    "#2C5655",
+    "#766541"
+   ],
+   "page": "https://satsmith.github.io/avatars/glowing-radiator/",
+   "svg": "https://satsmith.github.io/avatars/svg/glowing-radiator-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/glowing-radiator-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/glowing-radiator-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Glowing Radiator” avatar by SatSmith — https://satsmith.github.io/avatars/glowing-radiator/ — CC BY 4.0"
+  },
+  {
+   "slug": "silicon-crystal-boule",
+   "title": "Silicon Crystal Boule",
+   "description": "A gleaming silver cylinder of silicon hangs from a thin rod above a dark crucible of glowing orange melt, with an orange Bitcoin symbol on its side. This is the Czochralski method: a seed crystal is dipped into molten silicon and slowly drawn up as it turns. The grown crystal is sliced into wafers, the base for chips like those inside mining machines.",
+   "alt": "A silver silicon crystal with a Bitcoin symbol, pulled from a crucible of glowing melt",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "science-and-space",
+    "mining-hardware"
+   ],
+   "colors": [
+    "purple",
+    "orange"
+   ],
+   "palette": [
+    "#1E0D3D",
+    "#482343",
+    "#BEA689",
+    "#5F4648"
+   ],
+   "page": "https://satsmith.github.io/avatars/silicon-crystal-boule/",
+   "svg": "https://satsmith.github.io/avatars/svg/silicon-crystal-boule-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/silicon-crystal-boule-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/silicon-crystal-boule-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Silicon Crystal Boule” avatar by SatSmith — https://satsmith.github.io/avatars/silicon-crystal-boule/ — CC BY 4.0"
+  },
+  {
+   "slug": "hammer-on-orange",
+   "title": "Hammer on Orange",
+   "description": "A plain white hammer, with a flat face at one end and a tapered peen at the other, sits on solid orange. The hammer is one of the oldest tools people have made, so the shape needs no explanation. With no coin symbol, it suits any maker or open-source project.",
+   "alt": "A plain white hammer on solid orange",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "orange"
+   ],
+   "palette": [
+    "#F7931A",
+    "#FFFFFF",
+    "#FAC17B"
+   ],
+   "page": "https://satsmith.github.io/avatars/hammer-on-orange/",
+   "svg": "https://satsmith.github.io/avatars/svg/hammer-on-orange-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/hammer-on-orange-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/hammer-on-orange-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Hammer on Orange” avatar by SatSmith — https://satsmith.github.io/avatars/hammer-on-orange/ — CC BY 4.0"
+  },
+  {
+   "slug": "sat-calipers",
+   "title": "Sat Calipers",
+   "description": "Polished steel calipers close their jaws on a small orange Bitcoin coin, set against deep blue. A satoshi, or sat, is the smallest unit of Bitcoin, one hundred-millionth of a coin, so this is precision work. Calipers like these read sizes to a fraction of a millimeter.",
+   "alt": "Steel calipers measuring a small orange Bitcoin coin on deep blue",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools",
+    "money-and-markets"
+   ],
+   "colors": [
+    "blue",
+    "orange"
+   ],
+   "palette": [
+    "#163E6C",
+    "#D5DADE",
+    "#0E2C51",
+    "#82807B"
+   ],
+   "page": "https://satsmith.github.io/avatars/sat-calipers/",
+   "svg": "https://satsmith.github.io/avatars/svg/sat-calipers-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/sat-calipers-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/sat-calipers-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Sat Calipers” avatar by SatSmith — https://satsmith.github.io/avatars/sat-calipers/ — CC BY 4.0"
+  },
+  {
+   "slug": "damascus-steel-s-hook",
+   "title": "Damascus Steel S-Hook",
+   "description": "A large S-hook in patterned steel curves across a dark navy background, its lower tip still glowing orange from the fire. An S-hook is a classic first project at the forge, and this one is Damascus steel, built from welded layers that show as flowing lines. It also works as a monogram anyone can use: an S for sats, or for Satoshi.",
+   "alt": "A silver S-hook in patterned steel on dark navy, its tip glowing orange",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "monograms"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#141D2C",
+    "#A0A5AB",
+    "#3B2E2B"
+   ],
+   "page": "https://satsmith.github.io/avatars/damascus-steel-s-hook/",
+   "svg": "https://satsmith.github.io/avatars/svg/damascus-steel-s-hook-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/damascus-steel-s-hook-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/damascus-steel-s-hook-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Damascus Steel S-Hook” avatar by SatSmith — https://satsmith.github.io/avatars/damascus-steel-s-hook/ — CC BY 4.0"
+  },
+  {
+   "slug": "patent-drawing-anvil",
+   "title": "Patent Drawing Anvil",
+   "description": "This anvil is drawn in black ink on cream paper like an old patent drawing, with a bold outline, diagonal hatching and an orange Bitcoin symbol in a white medallion. Patent drawings assume light from the upper left, so the edges turned away from it, along the bottom and right, get thicker lines.",
+   "alt": "A black ink anvil with diagonal hatching and an orange Bitcoin medallion on cream",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools",
+    "art-styles"
+   ],
+   "colors": [
+    "cream",
+    "dark"
+   ],
+   "palette": [
+    "#F3EDDF",
+    "#171614",
+    "#555450",
+    "#AA9F8F"
+   ],
+   "page": "https://satsmith.github.io/avatars/patent-drawing-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/patent-drawing-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/patent-drawing-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/patent-drawing-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Patent Drawing Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/patent-drawing-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "heat-map-hammer",
+   "title": "Heat Map Hammer",
+   "description": "A twelve-by-twelve grid shades from deep purple through red and orange to pale yellow, and its hottest squares form a tilted pixel hammer, head at the upper left, handle reaching to the lower right. A heat-map colors each cell by its value, and here the highest values trace the shape of a tool. The glowing hammer stands out from the purple even as a small avatar.",
+   "alt": "A purple heat-map grid where the brightest yellow squares form a pixel hammer",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "science-and-space"
+   ],
+   "colors": [
+    "purple",
+    "gold"
+   ],
+   "palette": [
+    "#4A0D67",
+    "#310A56",
+    "#B53A52",
+    "#701A6A",
+    "#F6C75A"
+   ],
+   "page": "https://satsmith.github.io/avatars/heat-map-hammer/",
+   "svg": "https://satsmith.github.io/avatars/svg/heat-map-hammer-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/heat-map-hammer-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/heat-map-hammer-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Heat Map Hammer” avatar by SatSmith — https://satsmith.github.io/avatars/heat-map-hammer/ — CC BY 4.0"
+  },
+  {
+   "slug": "ember-flow-field",
+   "title": "Ember Flow Field",
+   "description": "Hundreds of fine lines in ember orange, gold, red and magenta sweep across dark plum and part to make room for a large white Bitcoin symbol. Each line follows the hidden currents of a flow field, a favorite creative-coding technique, so the picture ripples like hot air over a forge. Even at thumbnail size, the white symbol stays crisp against the texture.",
+   "alt": "A large white Bitcoin symbol amid swirling orange, gold and magenta lines on dark plum",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles"
+   ],
+   "colors": [
+    "orange",
+    "dark"
+   ],
+   "palette": [
+    "#1A0C23",
+    "#B36F30",
+    "#9A4233",
+    "#503026",
+    "#E6CAA1"
+   ],
+   "page": "https://satsmith.github.io/avatars/ember-flow-field/",
+   "svg": "https://satsmith.github.io/avatars/svg/ember-flow-field-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/ember-flow-field-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/ember-flow-field-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Ember Flow Field” avatar by SatSmith — https://satsmith.github.io/avatars/ember-flow-field/ — CC BY 4.0"
+  },
+  {
+   "slug": "campfire-flame",
+   "title": "Campfire Flame",
+   "description": "A campfire burns on two crossed logs in the dark, its red outer flame wrapping a bright orange core that holds a white Bitcoin symbol. Square embers drift up into the night. Every forge begins with a fire like this, and the warm, simple shape stays clear even at chat-icon size.",
+   "alt": "A campfire on crossed logs with a white Bitcoin symbol in the flame",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools",
+    "home-and-energy"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#130A12",
+    "#C36B35",
+    "#4A1610"
+   ],
+   "page": "https://satsmith.github.io/avatars/campfire-flame/",
+   "svg": "https://satsmith.github.io/avatars/svg/campfire-flame-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/campfire-flame-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/campfire-flame-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Campfire Flame” avatar by SatSmith — https://satsmith.github.io/avatars/campfire-flame/ — CC BY 4.0"
+  },
+  {
+   "slug": "orange-handheld",
+   "title": "Orange Handheld",
+   "description": "A small orange handheld device with soft corners shows a white anvil on a glossy black screen, above two buttons. It follows the look of pocket hardware made to keep keys safe, with an anodized finish that gives aluminum a hard, colored skin. It shows no coin, so it fits any hardware project.",
+   "alt": "An orange handheld device with an anvil on its black screen and two buttons",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "mining-hardware",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#22252D",
+    "#F8A743",
+    "#0D1014",
+    "#7E5527"
+   ],
+   "page": "https://satsmith.github.io/avatars/orange-handheld/",
+   "svg": "https://satsmith.github.io/avatars/svg/orange-handheld-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/orange-handheld-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/orange-handheld-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Orange Handheld” avatar by SatSmith — https://satsmith.github.io/avatars/orange-handheld/ — CC BY 4.0"
+  },
+  {
+   "slug": "silver-hallmark",
+   "title": "Silver Hallmark",
+   "description": "A plate of brushed silver carries a sunken dark panel with clipped corners, a raised Bitcoin symbol inside it and a warm orange glow across the lower corner. Makers have long punched marks like this into silver and gold to show who made a piece and that the metal is as pure as promised, a small guarantee anyone can check.",
+   "alt": "A raised Bitcoin symbol in a dark clipped-corner panel on brushed silver",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools",
+    "money-and-markets"
+   ],
+   "colors": [
+    "cream",
+    "orange"
+   ],
+   "palette": [
+    "#C1C8D0",
+    "#DCB084",
+    "#3E4750",
+    "#DCDFE4",
+    "#64666A"
+   ],
+   "page": "https://satsmith.github.io/avatars/silver-hallmark/",
+   "svg": "https://satsmith.github.io/avatars/svg/silver-hallmark-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/silver-hallmark-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/silver-hallmark-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Silver Hallmark” avatar by SatSmith — https://satsmith.github.io/avatars/silver-hallmark/ — CC BY 4.0"
+  },
+  {
+   "slug": "brutalist-anvil",
+   "title": "Brutalist Anvil",
+   "description": "A gray concrete building with faint board marks takes the shape of an anvil, its horn cantilevered to the left and one slot window lit orange, beneath a Bitcoin coin hanging like a sun. Brutalist builders often cast concrete in plank forms that left the wood grain behind, and the style is named after béton brut, French for raw concrete.",
+   "alt": "A concrete building shaped like an anvil, with a Bitcoin coin for a sun",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "blue",
+    "orange"
+   ],
+   "palette": [
+    "#3F3F76",
+    "#232654",
+    "#C3AC8E",
+    "#101120",
+    "#675C6A"
+   ],
+   "page": "https://satsmith.github.io/avatars/brutalist-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/brutalist-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/brutalist-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/brutalist-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Brutalist Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/brutalist-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "neon-hammer",
+   "title": "Neon Hammer",
+   "description": "A hammer drawn in pink neon tube glows through falling rain on a dark purple night, beside a white Bitcoin symbol fringed with cyan and magenta. Neon signs are glass tubes heated and bent by hand, a craft of its own. The color fringe mimics chromatic aberration, the split a lens can add to bright edges.",
+   "alt": "A pink neon hammer beside a white Bitcoin symbol fringed with cyan and magenta",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "pink"
+   ],
+   "palette": [
+    "#1C1A42",
+    "#360B40",
+    "#160726",
+    "#9E91C0",
+    "#5E1864"
+   ],
+   "page": "https://satsmith.github.io/avatars/neon-hammer/",
+   "svg": "https://satsmith.github.io/avatars/svg/neon-hammer-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/neon-hammer-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/neon-hammer-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Neon Hammer” avatar by SatSmith — https://satsmith.github.io/avatars/neon-hammer/ — CC BY 4.0"
+  },
+  {
+   "slug": "cooling-fan-hub",
+   "title": "Cooling Fan Hub",
+   "description": "A square case fan sits under a spiral wire grille, its seven gray blades circling an orange Bitcoin coin at the hub. Mining machines rely on fans like this to pull air across their hot chips, and the grille keeps fingers clear of the blades.",
+   "alt": "A square cooling fan under a spiral wire grille, with an orange Bitcoin coin hub",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "mining-hardware"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#181B20",
+    "#4B4F56",
+    "#C7B49E"
+   ],
+   "page": "https://satsmith.github.io/avatars/cooling-fan-hub/",
+   "svg": "https://satsmith.github.io/avatars/svg/cooling-fan-hub-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/cooling-fan-hub-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/cooling-fan-hub-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Cooling Fan Hub” avatar by SatSmith — https://satsmith.github.io/avatars/cooling-fan-hub/ — CC BY 4.0"
+  },
+  {
+   "slug": "contribution-grid-anvil",
+   "title": "Contribution Grid Anvil",
+   "description": "A grid of small squares, seven rows deep, is mostly dark, with a few dim squares scattered about and the brightest orange ones lined up into a pixel anvil, horn to the left. It borrows the contribution graph that shows a developer's commits day by day, so every bright square in the anvil stands for a busy day. It looks right at home on a GitHub profile.",
+   "alt": "A grid of dark squares where bright orange squares form a pixel anvil",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "code-and-terminal",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0D1117",
+    "#A76717"
+   ],
+   "page": "https://satsmith.github.io/avatars/contribution-grid-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/contribution-grid-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/contribution-grid-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/contribution-grid-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Contribution Grid Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/contribution-grid-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "crucible-coin-pour",
+   "title": "Crucible Coin Pour",
+   "description": "A pale clay crucible, tipped on its side, lets a line of glowing drops fall onto an orange Bitcoin coin, with a few small splashes and a warm glow below. A crucible is the heat-proof pot that holds molten metal for casting, and here the pour arrives as a finished coin.",
+   "alt": "A clay crucible pours glowing drops of metal onto an orange Bitcoin coin",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools",
+    "money-and-markets"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#1A120F",
+    "#5F3413",
+    "#D7A96F"
+   ],
+   "page": "https://satsmith.github.io/avatars/crucible-coin-pour/",
+   "svg": "https://satsmith.github.io/avatars/svg/crucible-coin-pour-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/crucible-coin-pour-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/crucible-coin-pour-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Crucible Coin Pour” avatar by SatSmith — https://satsmith.github.io/avatars/crucible-coin-pour/ — CC BY 4.0"
+  },
+  {
+   "slug": "nixie-tube",
+   "title": "Nixie Tube",
+   "description": "Inside a tall glass tube, a Bitcoin symbol glows warm orange under a fine honeycomb mesh, with faint, unlit wire outlines of a hammer and an anvil behind it. Real nixie tubes work the same way: each character is a shaped wire stacked behind the others, and the one switched on glows in neon gas. The warm glow carries well at small sizes on X or Nostr.",
+   "alt": "A glowing orange Bitcoin symbol inside a tall glass nixie tube",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "retro-tech"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#754526",
+    "#21130B",
+    "#3F210F",
+    "#CC9D71"
+   ],
+   "page": "https://satsmith.github.io/avatars/nixie-tube/",
+   "svg": "https://satsmith.github.io/avatars/svg/nixie-tube-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/nixie-tube-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/nixie-tube-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Nixie Tube” avatar by SatSmith — https://satsmith.github.io/avatars/nixie-tube/ — CC BY 4.0"
+  },
+  {
+   "slug": "molten-symbol",
+   "title": "Molten Symbol",
+   "description": "A large Bitcoin symbol glows like metal fresh from the fire, pale gold at the top and deep orange at the bottom. The faint, dark shape of a hammer lies behind it. Metalworkers judge heat by color: steel glows red, then orange, then yellow, and finally white as it gets hotter.",
+   "alt": "A large Bitcoin symbol glowing like molten metal, with a dark hammer behind it",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#35230D",
+    "#17120E",
+    "#F9AB45",
+    "#69401A"
+   ],
+   "page": "https://satsmith.github.io/avatars/molten-symbol/",
+   "svg": "https://satsmith.github.io/avatars/svg/molten-symbol-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/molten-symbol-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/molten-symbol-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Molten Symbol” avatar by SatSmith — https://satsmith.github.io/avatars/molten-symbol/ — CC BY 4.0"
+  },
+  {
+   "slug": "thermal-camera-view",
+   "title": "Thermal Camera View",
+   "description": "A Bitcoin symbol glows white-hot in a thermal camera view, haloed in yellow, red and magenta on deep purple. Corner brackets frame it, and a heat scale stands at the side. In this palette, cold shows as dark violet and the hottest spots turn white, and miners use the same cameras to find chips running hot.",
+   "alt": "A white-hot Bitcoin symbol in thermal camera colors, framed by corner brackets on purple",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "science-and-space"
+   ],
+   "colors": [
+    "purple",
+    "orange"
+   ],
+   "palette": [
+    "#37084D",
+    "#180631",
+    "#641750",
+    "#F4E7D9",
+    "#9C4950"
+   ],
+   "page": "https://satsmith.github.io/avatars/thermal-camera-view/",
+   "svg": "https://satsmith.github.io/avatars/svg/thermal-camera-view-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/thermal-camera-view-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/thermal-camera-view-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Thermal Camera View” avatar by SatSmith — https://satsmith.github.io/avatars/thermal-camera-view/ — CC BY 4.0"
+  },
+  {
+   "slug": "miner-cooling-airflow",
+   "title": "Miner Cooling Airflow",
+   "description": "Three pale arrows of cool air flow from a deep blue side through a dark mining machine, marked with a white Bitcoin symbol and a green light, and out as warm air into bright orange. Miners pull cool air in and push hot air out the far side, so mining farms line them up in cold and hot aisles.",
+   "alt": "Cold blue air flows through a dark Bitcoin miner and leaves as orange heat",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "mining-hardware",
+    "home-and-energy"
+   ],
+   "colors": [
+    "blue",
+    "orange"
+   ],
+   "palette": [
+    "#F36F19",
+    "#F38B29",
+    "#366CBD",
+    "#164488",
+    "#0C1728"
+   ],
+   "page": "https://satsmith.github.io/avatars/miner-cooling-airflow/",
+   "svg": "https://satsmith.github.io/avatars/svg/miner-cooling-airflow-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/miner-cooling-airflow-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/miner-cooling-airflow-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Miner Cooling Airflow” avatar by SatSmith — https://satsmith.github.io/avatars/miner-cooling-airflow/ — CC BY 4.0"
+  },
+  {
+   "slug": "crossed-hammers-shield",
+   "title": "Crossed Hammers Shield",
+   "description": "A dark shield with a thick orange rim holds two crossed steel hammers, their heads meeting just below an orange Bitcoin coin. Crossed hammers have long been a badge of miners, and the shield adds the feel of a guild crest. It makes a fitting avatar for a team or a mining pool.",
+   "alt": "Two crossed steel hammers below an orange Bitcoin coin on a dark, orange-rimmed shield",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0B1018",
+    "#1E2A3A",
+    "#ECAB5A",
+    "#674B2D"
+   ],
+   "page": "https://satsmith.github.io/avatars/crossed-hammers-shield/",
+   "svg": "https://satsmith.github.io/avatars/svg/crossed-hammers-shield-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/crossed-hammers-shield-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/crossed-hammers-shield-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Crossed Hammers Shield” avatar by SatSmith — https://satsmith.github.io/avatars/crossed-hammers-shield/ — CC BY 4.0"
+  },
+  {
+   "slug": "readme-badge",
+   "title": "README Badge",
+   "description": "A badge in two halves sits on a near-black background: gray on the left with a white hammer, orange on the right with a white Bitcoin symbol. It copies the small label-and-value badges at the top of many project READMEs, with the tool as the label and Bitcoin as the value. It makes a neat picture for a project account on X or Discord.",
+   "alt": "A badge with a white hammer on gray and a white Bitcoin symbol on orange",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "code-and-terminal",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0D1117",
+    "#F59827",
+    "#484849",
+    "#F7D5AB",
+    "#A8783E"
+   ],
+   "page": "https://satsmith.github.io/avatars/readme-badge/",
+   "svg": "https://satsmith.github.io/avatars/svg/readme-badge-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/readme-badge-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/readme-badge-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“README Badge” avatar by SatSmith — https://satsmith.github.io/avatars/readme-badge/ — CC BY 4.0"
+  },
+  {
+   "slug": "code-braces",
+   "title": "Code Braces",
+   "description": "An orange Bitcoin symbol sits between two purple curly braces on a dark slate background, with faint guide lines dividing the space into three equal cells. In a monospaced code font each character gets the same width, and braces wrap a block of code, so this spells Bitcoin as code in just three characters. Even at icon size, the three shapes stay easy to read.",
+   "alt": "An orange Bitcoin symbol between purple curly braces on a dark code grid",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "dark",
+    "purple"
+   ],
+   "palette": [
+    "#222736",
+    "#8C656F"
+   ],
+   "page": "https://satsmith.github.io/avatars/code-braces/",
+   "svg": "https://satsmith.github.io/avatars/svg/code-braces-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/code-braces-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/code-braces-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Code Braces” avatar by SatSmith — https://satsmith.github.io/avatars/code-braces/ — CC BY 4.0"
+  },
+  {
+   "slug": "point-cloud-hammer",
+   "title": "Point Cloud Hammer",
+   "description": "A hammer floats in the dark, built from about 1,800 tiny dots: warm orange for the head, steel blue for the handle. It is drawn as a point cloud, the way 3D scanners record objects; read each dot as a sat and the whole tool is made of small change. With no coin symbol, it suits Ethereum, Nostr or any open-source project.",
+   "alt": "A hammer made of about 1,800 tiny dots, with an orange head and blue handle",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "art-styles"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0B0F1A",
+    "#7B7158"
+   ],
+   "page": "https://satsmith.github.io/avatars/point-cloud-hammer/",
+   "svg": "https://satsmith.github.io/avatars/svg/point-cloud-hammer-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/point-cloud-hammer-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/point-cloud-hammer-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Point Cloud Hammer” avatar by SatSmith — https://satsmith.github.io/avatars/point-cloud-hammer/ — CC BY 4.0"
+  },
+  {
+   "slug": "green-phosphor-monitor",
+   "title": "Green Phosphor Monitor",
+   "description": "An old beige monitor with a small green power light frames a curved green screen, where a glowing hammer strikes a big Bitcoin symbol and sparks fly. Green-phosphor terminals were once the everyday computer screen, and their fine scanlines come from an electron beam drawing the picture one line at a time.",
+   "alt": "A beige monitor whose green screen shows a hammer striking a Bitcoin symbol",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "retro-tech",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "cream",
+    "green"
+   ],
+   "palette": [
+    "#C9BFAA",
+    "#E3DAC8",
+    "#141F15",
+    "#2B3F2B",
+    "#ABA890"
+   ],
+   "page": "https://satsmith.github.io/avatars/green-phosphor-monitor/",
+   "svg": "https://satsmith.github.io/avatars/svg/green-phosphor-monitor-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/green-phosphor-monitor-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/green-phosphor-monitor-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Green Phosphor Monitor” avatar by SatSmith — https://satsmith.github.io/avatars/green-phosphor-monitor/ — CC BY 4.0"
+  },
+  {
+   "slug": "block-time-clock",
+   "title": "Block Time Clock",
+   "description": "A white station clock with bold black bar markers sits on charcoal; an orange wedge covers the first ten minutes, and its orange second hand ends in a small hammer. Ten minutes is the target time between mined blocks, so this clock keeps block time. With no coin on the dial, it fits any project that runs like clockwork.",
+   "alt": "A white station clock on charcoal with an orange ten-minute wedge and hammer-tipped second hand",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "retro-tech"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#1B1D21",
+    "#FFFFFF",
+    "#BCA891"
+   ],
+   "page": "https://satsmith.github.io/avatars/block-time-clock/",
+   "svg": "https://satsmith.github.io/avatars/svg/block-time-clock-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/block-time-clock-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/block-time-clock-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Block Time Clock” avatar by SatSmith — https://satsmith.github.io/avatars/block-time-clock/ — CC BY 4.0"
+  },
+  {
+   "slug": "atomic-starburst",
+   "title": "Atomic Starburst",
+   "description": "An orange Bitcoin coin sits at the heart of a cream starburst on teal, its long and short rays tipped with cream and gold balls. Ball-tipped starbursts, four-point sparkles and boomerang swooshes were favorite ornaments of the atomic age, found on wall clocks, diner signs and printed fabrics.",
+   "alt": "An orange Bitcoin coin at the center of a cream starburst on teal",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles"
+   ],
+   "colors": [
+    "teal",
+    "orange"
+   ],
+   "palette": [
+    "#0C716E",
+    "#F8C174",
+    "#3B9A8F"
+   ],
+   "page": "https://satsmith.github.io/avatars/atomic-starburst/",
+   "svg": "https://satsmith.github.io/avatars/svg/atomic-starburst-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/atomic-starburst-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/atomic-starburst-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Atomic Starburst” avatar by SatSmith — https://satsmith.github.io/avatars/atomic-starburst/ — CC BY 4.0"
+  },
+  {
+   "slug": "tongs-and-coin-print",
+   "title": "Tongs and Coin Print",
+   "description": "Blue tongs grip the rim of an orange Bitcoin coin, and a halo of halftone dots spreads out from it like heat off hot metal. The grainy cream paper, flat inks and slightly shifted blue layer give it the look of a two-ink stencil print. That off-register blue is part of the charm, as in any small-press zine.",
+   "alt": "Blue tongs gripping an orange Bitcoin coin ringed with halftone dots on cream paper",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "art-styles",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "cream",
+    "orange"
+   ],
+   "palette": [
+    "#E7E0D2",
+    "#BD8445",
+    "#E4CBA9"
+   ],
+   "page": "https://satsmith.github.io/avatars/tongs-and-coin-print/",
+   "svg": "https://satsmith.github.io/avatars/svg/tongs-and-coin-print-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/tongs-and-coin-print-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/tongs-and-coin-print-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Tongs and Coin Print” avatar by SatSmith — https://satsmith.github.io/avatars/tongs-and-coin-print/ — CC BY 4.0"
+  },
+  {
+   "slug": "cracked-lava-ingot",
+   "title": "Cracked Lava Ingot",
+   "description": "A freshly cast ingot is cooling into plates of black crust, and glowing orange cracks run between them like lava. Through the front face, a Bitcoin symbol still glows molten yellow. Metal cools from the outside in, so the core stays hot long after the surface darkens.",
+   "alt": "A dark ingot split by glowing orange cracks, a molten Bitcoin symbol on its face",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#250A05",
+    "#642B12",
+    "#C97B31"
+   ],
+   "page": "https://satsmith.github.io/avatars/cracked-lava-ingot/",
+   "svg": "https://satsmith.github.io/avatars/svg/cracked-lava-ingot-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/cracked-lava-ingot-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/cracked-lava-ingot-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Cracked Lava Ingot” avatar by SatSmith — https://satsmith.github.io/avatars/cracked-lava-ingot/ — CC BY 4.0"
+  },
+  {
+   "slug": "amber-oscilloscope",
+   "title": "Amber Oscilloscope",
+   "description": "A circular screen with a fine amber grid shows one sharp spike followed by a wave that slowly fades, glowing like a vintage phosphor display. It pictures an anvil ringing after a hammer blow: one hard hit, then a tone that dies away, which engineers call a damped sine wave. No coin symbol appears, so it works for any electronics tinkerer.",
+   "alt": "An amber oscilloscope screen showing a sharp spike and a slowly fading wave",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "retro-tech",
+    "science-and-space"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#1B1C1E",
+    "#0B0502",
+    "#A67037"
+   ],
+   "page": "https://satsmith.github.io/avatars/amber-oscilloscope/",
+   "svg": "https://satsmith.github.io/avatars/svg/amber-oscilloscope-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/amber-oscilloscope-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/amber-oscilloscope-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Amber Oscilloscope” avatar by SatSmith — https://satsmith.github.io/avatars/amber-oscilloscope/ — CC BY 4.0"
+  },
+  {
+   "slug": "panel-meter",
+   "title": "Panel Meter",
+   "description": "A black panel meter sits on deep blue, its cream dial marked with an orange Bitcoin symbol as the unit and its needle swung into the orange band. Like a precise lab meter, it has a slotted zero screw and a silver mirror arc, so you can line the needle up with its reflection for an exact reading.",
+   "alt": "A black panel meter on blue with an orange Bitcoin symbol as its unit",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "retro-tech",
+    "science-and-space"
+   ],
+   "colors": [
+    "blue",
+    "dark"
+   ],
+   "palette": [
+    "#19498B",
+    "#F3EAD3",
+    "#11100E",
+    "#193357",
+    "#587191"
+   ],
+   "page": "https://satsmith.github.io/avatars/panel-meter/",
+   "svg": "https://satsmith.github.io/avatars/svg/panel-meter-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/panel-meter-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/panel-meter-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Panel Meter” avatar by SatSmith — https://satsmith.github.io/avatars/panel-meter/ — CC BY 4.0"
+  },
+  {
+   "slug": "guilloche-seal",
+   "title": "Guilloche Seal",
+   "description": "An orange Bitcoin coin sits at the center of a rosette of fine looping lines in gold and mint green, framed by gold borders on deep green. Guilloche, the interlaced engraving of rose-engine lathes, guards banknotes because it is so hard to copy, and here it seals the coin the same way.",
+   "alt": "An orange Bitcoin coin inside fine gold and mint engraved rings on deep green",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets",
+    "art-styles"
+   ],
+   "colors": [
+    "green",
+    "gold"
+   ],
+   "palette": [
+    "#093226",
+    "#A4A76C",
+    "#B28835",
+    "#204935",
+    "#ADBA89"
+   ],
+   "page": "https://satsmith.github.io/avatars/guilloche-seal/",
+   "svg": "https://satsmith.github.io/avatars/svg/guilloche-seal-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/guilloche-seal-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/guilloche-seal-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Guilloche Seal” avatar by SatSmith — https://satsmith.github.io/avatars/guilloche-seal/ — CC BY 4.0"
+  },
+  {
+   "slug": "vault-door-wheel",
+   "title": "Vault Door Wheel",
+   "description": "This circular vault door has a brushed steel ring set with brass studs and a green lacquered face. Its four-spoke handle turns on an orange Bitcoin coin, so the whole lock pivots on the coin. A wheel like this drives heavy bolts into the frame, which makes it a neat picture of self-custody.",
+   "alt": "A green vault door in a studded steel ring, a Bitcoin coin at its hub",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets"
+   ],
+   "colors": [
+    "dark",
+    "green"
+   ],
+   "palette": [
+    "#0C5241",
+    "#111A29",
+    "#9F9277",
+    "#C9CBCA",
+    "#396353"
+   ],
+   "page": "https://satsmith.github.io/avatars/vault-door-wheel/",
+   "svg": "https://satsmith.github.io/avatars/svg/vault-door-wheel-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/vault-door-wheel-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/vault-door-wheel-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Vault Door Wheel” avatar by SatSmith — https://satsmith.github.io/avatars/vault-door-wheel/ — CC BY 4.0"
+  },
+  {
+   "slug": "pegboard-hammer",
+   "title": "Pegboard Hammer",
+   "description": "An orange hammer shape is painted on a cream pegboard, with two small metal pegs where the hammer usually hangs. Workshops use shadow boards like this so an empty outline shows at a glance which tool is out, and here the hammer is away doing its job. With no coin symbol, it fits any maker or open-source project.",
+   "alt": "An orange hammer outline painted on a cream pegboard with two bare pegs",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "cream",
+    "orange"
+   ],
+   "palette": [
+    "#EEE8DD",
+    "#D79A51"
+   ],
+   "page": "https://satsmith.github.io/avatars/pegboard-hammer/",
+   "svg": "https://satsmith.github.io/avatars/svg/pegboard-hammer-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/pegboard-hammer-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/pegboard-hammer-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Pegboard Hammer” avatar by SatSmith — https://satsmith.github.io/avatars/pegboard-hammer/ — CC BY 4.0"
+  },
+  {
+   "slug": "tokamak-core",
+   "title": "Tokamak Core",
+   "description": "A fusion reactor in cross-section: nested D-shaped bands of plasma glow from violet to magenta to orange, with a white Bitcoin symbol at the core and copper coils at the edges. A tokamak holds plasma hotter than the center of the Sun inside magnetic fields, a forge far beyond any coal fire. That glowing D is easy to spot in a crowded member list.",
+   "alt": "A white Bitcoin symbol at the core of nested purple, pink and orange D shapes",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "science-and-space",
+    "home-and-energy"
+   ],
+   "colors": [
+    "purple",
+    "orange"
+   ],
+   "palette": [
+    "#0F041A",
+    "#8B2170",
+    "#E3B180",
+    "#AA675F"
+   ],
+   "page": "https://satsmith.github.io/avatars/tokamak-core/",
+   "svg": "https://satsmith.github.io/avatars/svg/tokamak-core-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/tokamak-core-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/tokamak-core-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Tokamak Core” avatar by SatSmith — https://satsmith.github.io/avatars/tokamak-core/ — CC BY 4.0"
+  },
+  {
+   "slug": "gold-foil-ledger",
+   "title": "Gold Foil Ledger",
+   "description": "A bound ledger with a green cloth cover, oxblood leather spine and corners, and a red ribbon marker rests on warm orange. A Bitcoin symbol is stamped in gold foil on the cover, inside a fine double frame. Bookbinders press a heated brass die through the foil to make marks like this, a fitting craft for a public ledger.",
+   "alt": "A green ledger with an oxblood spine and a gold-stamped Bitcoin symbol, on orange",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets"
+   ],
+   "colors": [
+    "orange",
+    "green"
+   ],
+   "palette": [
+    "#F8971F",
+    "#536B37",
+    "#4B3A30",
+    "#CC8521",
+    "#F1A43A"
+   ],
+   "page": "https://satsmith.github.io/avatars/gold-foil-ledger/",
+   "svg": "https://satsmith.github.io/avatars/svg/gold-foil-ledger-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/gold-foil-ledger-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/gold-foil-ledger-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Gold Foil Ledger” avatar by SatSmith — https://satsmith.github.io/avatars/gold-foil-ledger/ — CC BY 4.0"
+  },
+  {
+   "slug": "forged-tally",
+   "title": "Forged Tally",
+   "description": "Four pale steel bars stand in a row, and a fifth bar, glowing orange with a white-hot core, cuts across them to close the count. Tally marks are one of the oldest ways to count, and block height is a count too: one more for every block added to the chain.",
+   "alt": "Four steel bars crossed by a fifth glowing orange bar, like tally marks",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#21150D",
+    "#D0BB9F",
+    "#7E5031"
+   ],
+   "page": "https://satsmith.github.io/avatars/forged-tally/",
+   "svg": "https://satsmith.github.io/avatars/svg/forged-tally-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/forged-tally-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/forged-tally-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Forged Tally” avatar by SatSmith — https://satsmith.github.io/avatars/forged-tally/ — CC BY 4.0"
+  },
+  {
+   "slug": "silicon-chip-art",
+   "title": "Silicon Chip Art",
+   "description": "A bare chip die shimmers in blue, teal and gold, edged with tiny gold pads, with a ring of striped cores circling a framed gold Bitcoin symbol. Under a microscope, real chips shine with rainbow colors from their thin layers, and chip makers have long hidden small drawings in the metal, known as chip art.",
+   "alt": "A shimmering blue and gold chip die with a gold Bitcoin symbol at its center",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "mining-hardware",
+    "science-and-space"
+   ],
+   "colors": [
+    "teal",
+    "gold"
+   ],
+   "palette": [
+    "#06070A",
+    "#48857C",
+    "#8D8D59",
+    "#22222C",
+    "#DBC165"
+   ],
+   "page": "https://satsmith.github.io/avatars/silicon-chip-art/",
+   "svg": "https://satsmith.github.io/avatars/svg/silicon-chip-art-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/silicon-chip-art-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/silicon-chip-art-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Silicon Chip Art” avatar by SatSmith — https://satsmith.github.io/avatars/silicon-chip-art/ — CC BY 4.0"
+  },
+  {
+   "slug": "riveted-leather-patch",
+   "title": "Riveted Leather Patch",
+   "description": "A tan leather patch with cream stitching and a brass rivet in each corner carries a chocolate-brown Bitcoin symbol pressed into its surface, set against deep oxblood with a fine leather grain. Leatherworkers have long marked their goods this way, stamping a maker's mark into the hide, much like the patch on the back of a pair of work jeans.",
+   "alt": "A tan leather patch with stitching, brass corner rivets and a pressed Bitcoin symbol",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#34120D",
+    "#A36A39",
+    "#BF8F5D"
+   ],
+   "page": "https://satsmith.github.io/avatars/riveted-leather-patch/",
+   "svg": "https://satsmith.github.io/avatars/svg/riveted-leather-patch-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/riveted-leather-patch-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/riveted-leather-patch-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Riveted Leather Patch” avatar by SatSmith — https://satsmith.github.io/avatars/riveted-leather-patch/ — CC BY 4.0"
+  },
+  {
+   "slug": "open-padlock-diff",
+   "title": "Open Padlock Diff",
+   "description": "An orange padlock with a white Bitcoin symbol shows two shackles at once: a dull red one in the closed position and a bright green one swung open. A red minus and a green plus beside them borrow the colors of a code diff, where the closed lock is removed and the open one added, much like a project opening up its code.",
+   "alt": "An orange Bitcoin padlock with a red closed shackle and a green open one",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0D1117",
+    "#E6992B",
+    "#9AC776",
+    "#C66621"
+   ],
+   "page": "https://satsmith.github.io/avatars/open-padlock-diff/",
+   "svg": "https://satsmith.github.io/avatars/svg/open-padlock-diff-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/open-padlock-diff-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/open-padlock-diff-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Open Padlock Diff” avatar by SatSmith — https://satsmith.github.io/avatars/open-padlock-diff/ — CC BY 4.0"
+  },
+  {
+   "slug": "node-network-anvil",
+   "title": "Node Network Anvil",
+   "description": "Glowing nodes joined by orange lines stack up in five layers on deep navy, and together they trace an anvil: long top and pointed horn, narrow middle, wide foot. Each layer is wired to the next, so the anvil is built from connections rather than steel. Without a coin symbol, it works for Ethereum, Nostr or any open-source project.",
+   "alt": "Glowing nodes and orange lines in five layers, shaped like an anvil on navy",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "science-and-space"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#111737",
+    "#B68554",
+    "#2B273E"
+   ],
+   "page": "https://satsmith.github.io/avatars/node-network-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/node-network-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/node-network-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/node-network-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Node Network Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/node-network-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "calculator-shift-key",
+   "title": "Calculator Shift Key",
+   "description": "Among dark calculator keys sits one orange key with a large white Bitcoin symbol on top, a small blue hammer on its front face and a gold anvil printed above it. Some classic calculators gave each key three jobs this way, with the main legend on top and extra functions marked in gold and blue. It reads as clearly as an app icon at small sizes.",
+   "alt": "An orange calculator key with a white Bitcoin symbol among dark keys",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "retro-tech"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#403833",
+    "#1C1815",
+    "#F8AE49",
+    "#73512E"
+   ],
+   "page": "https://satsmith.github.io/avatars/calculator-shift-key/",
+   "svg": "https://satsmith.github.io/avatars/svg/calculator-shift-key-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/calculator-shift-key-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/calculator-shift-key-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Calculator Shift Key” avatar by SatSmith — https://satsmith.github.io/avatars/calculator-shift-key/ — CC BY 4.0"
+  },
+  {
+   "slug": "amber-terminal-anvil",
+   "title": "Amber Terminal Anvil",
+   "description": "Rows of dim amber data fill a black terminal screen, and only the rows inside an anvil silhouette shine bright, under a red line and a white Bitcoin symbol header. It borrows the dense amber-on-black look of trading terminals, where every line of the screen is packed with figures.",
+   "alt": "An anvil made of bright amber text rows on a black terminal screen",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#050403",
+    "#351A07",
+    "#B68435"
+   ],
+   "page": "https://satsmith.github.io/avatars/amber-terminal-anvil/",
+   "svg": "https://satsmith.github.io/avatars/svg/amber-terminal-anvil-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/amber-terminal-anvil-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/amber-terminal-anvil-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Amber Terminal Anvil” avatar by SatSmith — https://satsmith.github.io/avatars/amber-terminal-anvil/ — CC BY 4.0"
+  },
+  {
+   "slug": "workshop-receipt",
+   "title": "Workshop Receipt",
+   "description": "A paper till receipt with serrated edges sits on cobalt blue, headed by a black Bitcoin coin and finished with a barcode. Its line items are tiny icons of a hammer, an anvil and a chip, a bill of work for building mining hardware. Receipts like this are printed with heat instead of ink, on paper that darkens where it is warmed.",
+   "alt": "A paper receipt topped with a black Bitcoin coin, tool icons and a barcode",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets"
+   ],
+   "colors": [
+    "blue",
+    "cream"
+   ],
+   "palette": [
+    "#17459F",
+    "#0F327B",
+    "#FDFCFA",
+    "#E4E2DE",
+    "#0F2757"
+   ],
+   "page": "https://satsmith.github.io/avatars/workshop-receipt/",
+   "svg": "https://satsmith.github.io/avatars/svg/workshop-receipt-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/workshop-receipt-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/workshop-receipt-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Workshop Receipt” avatar by SatSmith — https://satsmith.github.io/avatars/workshop-receipt/ — CC BY 4.0"
+  },
+  {
+   "slug": "hammer-candlestick",
+   "title": "Hammer Candlestick",
+   "description": "On a dark chart grid, two red candles step down, an orange hammer stands in for the next candle, and a tall green candle follows. The hammer carries a Bitcoin symbol on its head. Traders call a candle with a short body and a long lower wick a hammer, and often read it as a turn after a fall.",
+   "alt": "An orange hammer with a Bitcoin symbol between red and green price candles",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0F1829",
+    "#BD8945",
+    "#382A23"
+   ],
+   "page": "https://satsmith.github.io/avatars/hammer-candlestick/",
+   "svg": "https://satsmith.github.io/avatars/svg/hammer-candlestick-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/hammer-candlestick-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/hammer-candlestick-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Hammer Candlestick” avatar by SatSmith — https://satsmith.github.io/avatars/hammer-candlestick/ — CC BY 4.0"
+  },
+  {
+   "slug": "drop-cap-letter-s",
+   "title": "Drop Cap Letter S",
+   "description": "A large black S sits in an orange box at the top of a cream page, beside neat bars of text, the way a magazine article opens with a drop cap. Its sharp thick-and-thin strokes follow the Didone style, and a tiny Bitcoin coin closes the last line as the end mark. It works as an S for sats, or for Satoshi.",
+   "alt": "A black serif S in an orange drop-cap box on a cream text page",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "monograms",
+    "art-styles"
+   ],
+   "colors": [
+    "cream",
+    "orange"
+   ],
+   "palette": [
+    "#F3EADA",
+    "#EAB97B",
+    "#735632"
+   ],
+   "page": "https://satsmith.github.io/avatars/drop-cap-letter-s/",
+   "svg": "https://satsmith.github.io/avatars/svg/drop-cap-letter-s-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/drop-cap-letter-s-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/drop-cap-letter-s-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Drop Cap Letter S” avatar by SatSmith — https://satsmith.github.io/avatars/drop-cap-letter-s/ — CC BY 4.0"
+  },
+  {
+   "slug": "solar-a-frame-cabin",
+   "title": "Solar A-Frame Cabin",
+   "description": "Under a starry sky, a timber A-frame cabin stands in the snow among dark pines, one roof slope covered in blue solar panels. Its circular gable window glows orange with a Bitcoin symbol, above a warmly lit door. Off-grid homes make their own power, and some put spare solar output to work mining.",
+   "alt": "A snowy A-frame cabin with solar panels and a glowing Bitcoin window at night",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "home-and-energy"
+   ],
+   "colors": [
+    "blue"
+   ],
+   "palette": [
+    "#0A1A34",
+    "#D1E0EE",
+    "#132B5B",
+    "#524450",
+    "#B9BBB9"
+   ],
+   "page": "https://satsmith.github.io/avatars/solar-a-frame-cabin/",
+   "svg": "https://satsmith.github.io/avatars/svg/solar-a-frame-cabin-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/solar-a-frame-cabin-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/solar-a-frame-cabin-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Solar A-Frame Cabin” avatar by SatSmith — https://satsmith.github.io/avatars/solar-a-frame-cabin/ — CC BY 4.0"
+  },
+  {
+   "slug": "tempered-s-hook",
+   "title": "Tempered S-Hook",
+   "description": "A steel S-hook hangs from a rail and holds an orange Bitcoin coin in its lower curve, its color running from straw at the top through bronze and purple to blue. These are temper colors: when hardened steel is gently reheated, a thin film of oxide forms on it, and its color shifts as the heat rises.",
+   "alt": "A straw-to-blue S-hook hangs from a rail, holding an orange Bitcoin coin",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "dark",
+    "rainbow"
+   ],
+   "palette": [
+    "#282D35",
+    "#C6A77F",
+    "#16191D",
+    "#524860"
+   ],
+   "page": "https://satsmith.github.io/avatars/tempered-s-hook/",
+   "svg": "https://satsmith.github.io/avatars/svg/tempered-s-hook-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/tempered-s-hook-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/tempered-s-hook-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Tempered S-Hook” avatar by SatSmith — https://satsmith.github.io/avatars/tempered-s-hook/ — CC BY 4.0"
+  },
+  {
+   "slug": "mempool-blocks",
+   "title": "Mempool Blocks",
+   "description": "Two cubes face each other across a dashed line. On the left, a hot orange block carries a dark Bitcoin sign under a burst of sparks; on the right sits a cool violet block that has already been mined. Some block explorers show the chain the same way, with blocks waiting in the mempool on one side and mined blocks on the other.",
+   "alt": "An orange Bitcoin block and a violet block on either side of a dashed line",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#1D2037",
+    "#D09A78",
+    "#5E4876"
+   ],
+   "page": "https://satsmith.github.io/avatars/mempool-blocks/",
+   "svg": "https://satsmith.github.io/avatars/svg/mempool-blocks-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/mempool-blocks-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/mempool-blocks-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Mempool Blocks” avatar by SatSmith — https://satsmith.github.io/avatars/mempool-blocks/ — CC BY 4.0"
+  },
+  {
+   "slug": "mining-farm-rack",
+   "title": "Mining Farm Rack",
+   "description": "A dark rack holds four machines, each with three fans and a small status light; three are cool gray and one glows hot orange. Faint racks on either side hint at a long row. Large mining sites line up thousands of machines like these, all humming day and night.",
+   "alt": "A rack of four fan units, three gray and one glowing orange, on dark teal",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "mining-hardware"
+   ],
+   "colors": [
+    "teal",
+    "orange"
+   ],
+   "palette": [
+    "#0C2129",
+    "#292F30",
+    "#3F4141",
+    "#947F63"
+   ],
+   "page": "https://satsmith.github.io/avatars/mining-farm-rack/",
+   "svg": "https://satsmith.github.io/avatars/svg/mining-farm-rack-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/mining-farm-rack-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/mining-farm-rack-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Mining Farm Rack” avatar by SatSmith — https://satsmith.github.io/avatars/mining-farm-rack/ — CC BY 4.0"
+  },
+  {
+   "slug": "changelog-chain",
+   "title": "Changelog Chain",
+   "description": "Three chain links climb diagonally across a dark background: the lowest is cool gray steel, the middle one, turned edge-on, is a deep brick red, and the top link still glows bright orange. Each link stands for a release in a project's changelog, joined to the one before it and cooling as it ages. It carries no coin symbol, so it suits any project that keeps shipping.",
+   "alt": "Three chain links on a diagonal: cool steel, deep red and glowing orange",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#211A17",
+    "#9F7443"
+   ],
+   "page": "https://satsmith.github.io/avatars/changelog-chain/",
+   "svg": "https://satsmith.github.io/avatars/svg/changelog-chain-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/changelog-chain-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/changelog-chain-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Changelog Chain” avatar by SatSmith — https://satsmith.github.io/avatars/changelog-chain/ — CC BY 4.0"
+  },
+  {
+   "slug": "glowing-block-cube",
+   "title": "Glowing Block Cube",
+   "description": "Sixty-four small blocks stack into a cube, four along each edge: the top layer glows orange, the three below are cool steel gray, and the front corner block has lifted clear, glowing almost white. It is drawn in isometric view, which shows three faces at once with no vanishing point, a style long used in technical drawings. Free of any coin symbol, it suits builders on every chain.",
+   "alt": "A cube of small blocks, its top glowing orange, one white-hot block lifted",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "art-styles"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#0D1018",
+    "#4D403A",
+    "#E0A24A",
+    "#252529"
+   ],
+   "page": "https://satsmith.github.io/avatars/glowing-block-cube/",
+   "svg": "https://satsmith.github.io/avatars/svg/glowing-block-cube-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/glowing-block-cube-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/glowing-block-cube-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Glowing Block Cube” avatar by SatSmith — https://satsmith.github.io/avatars/glowing-block-cube/ — CC BY 4.0"
+  },
+  {
+   "slug": "anvil-spec-card",
+   "title": "Anvil Spec Card",
+   "description": "A tidy white card sits on deep teal, its orange header holding a white anvil above a dark title bar, three colored tag pills and rows of orange bars. Every good tool ships with a spec sheet, and this one gives the anvil its own. Without a coin symbol, it suits any maker who loves clear documentation.",
+   "alt": "A white spec card with an orange header and white anvil on deep teal",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "code-and-terminal",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "teal",
+    "orange"
+   ],
+   "palette": [
+    "#FDFDFB",
+    "#0D5453",
+    "#DE8E29",
+    "#06393A",
+    "#ECCEA5"
+   ],
+   "page": "https://satsmith.github.io/avatars/anvil-spec-card/",
+   "svg": "https://satsmith.github.io/avatars/svg/anvil-spec-card-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/anvil-spec-card-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/anvil-spec-card-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Anvil Spec Card” avatar by SatSmith — https://satsmith.github.io/avatars/anvil-spec-card/ — CC BY 4.0"
+  },
+  {
+   "slug": "chip-target-lock",
+   "title": "Chip Target Lock",
+   "description": "Four bright aqua brackets close in on an orange chip with silver pins and a white Bitcoin symbol, inside a tick-marked scope ring on a navy grid. It borrows the target lock of a mission-control tracking screen, with the hashing chip in its sights. It stays sharp even at 24 pixels, which suits a Telegram or Discord profile picture.",
+   "alt": "Aqua corner brackets lock onto an orange chip marked with a white Bitcoin symbol",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "mining-hardware",
+    "science-and-space"
+   ],
+   "colors": [
+    "blue",
+    "orange"
+   ],
+   "palette": [
+    "#0F2748",
+    "#AFB785",
+    "#09172E",
+    "#5C5D4F"
+   ],
+   "page": "https://satsmith.github.io/avatars/chip-target-lock/",
+   "svg": "https://satsmith.github.io/avatars/svg/chip-target-lock-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/chip-target-lock-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/chip-target-lock-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Chip Target Lock” avatar by SatSmith — https://satsmith.github.io/avatars/chip-target-lock/ — CC BY 4.0"
+  },
+  {
+   "slug": "mars-dome-forge",
+   "title": "Mars Dome Forge",
+   "description": "A glass dome glows on a rust-red plain at dusk, sheltering an anvil, flying sparks and a white Bitcoin symbol, while two pale moons hang in a purple sky. Mars really does have two small moons, and the scene nods to space-age paintings of settlements on other worlds, giving the colony a forge of its own.",
+   "alt": "A glowing glass dome on a red planet at dusk, with an anvil inside",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "science-and-space",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "red",
+    "purple"
+   ],
+   "palette": [
+    "#351143",
+    "#7E2827",
+    "#57202D",
+    "#933B40",
+    "#C09370"
+   ],
+   "page": "https://satsmith.github.io/avatars/mars-dome-forge/",
+   "svg": "https://satsmith.github.io/avatars/svg/mars-dome-forge-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/mars-dome-forge-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/mars-dome-forge-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Mars Dome Forge” avatar by SatSmith — https://satsmith.github.io/avatars/mars-dome-forge/ — CC BY 4.0"
+  },
+  {
+   "slug": "stamped-gold-bar",
+   "title": "Stamped Gold Bar",
+   "description": "A cast gold bar with beveled edges lies tilted on dark teal, a Bitcoin symbol struck into its brushed top face. Beside the symbol sits a small oval maker's mark with an anvil inside. Metalworkers and assay offices punch marks like this into precious metal to show its purity and who made it.",
+   "alt": "A beveled gold bar stamped with a Bitcoin symbol and an oval anvil mark",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets",
+    "forge-and-tools"
+   ],
+   "colors": [
+    "teal",
+    "gold"
+   ],
+   "palette": [
+    "#0C343C",
+    "#F7D36B",
+    "#C8972B",
+    "#294438"
+   ],
+   "page": "https://satsmith.github.io/avatars/stamped-gold-bar/",
+   "svg": "https://satsmith.github.io/avatars/svg/stamped-gold-bar-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/stamped-gold-bar-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/stamped-gold-bar-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Stamped Gold Bar” avatar by SatSmith — https://satsmith.github.io/avatars/stamped-gold-bar/ — CC BY 4.0"
+  },
+  {
+   "slug": "auction-bid-paddle",
+   "title": "Auction Bid Paddle",
+   "description": "An auction paddle rises against deep red velvet, its white face ringed in orange and marked with a black Bitcoin symbol instead of a bidder number. Its handle is twisted iron with a brass collar, the kind of twist a metalworker gives hot square bar. The bold black sign stays sharp when small, so it reads well in a busy chat list.",
+   "alt": "An orange-rimmed auction paddle with a black Bitcoin symbol, raised against red velvet",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets"
+   ],
+   "colors": [
+    "red",
+    "orange"
+   ],
+   "palette": [
+    "#790E21",
+    "#F5DFC1",
+    "#5A0918"
+   ],
+   "page": "https://satsmith.github.io/avatars/auction-bid-paddle/",
+   "svg": "https://satsmith.github.io/avatars/svg/auction-bid-paddle-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/auction-bid-paddle-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/auction-bid-paddle-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Auction Bid Paddle” avatar by SatSmith — https://satsmith.github.io/avatars/auction-bid-paddle/ — CC BY 4.0"
+  },
+  {
+   "slug": "geothermal-well",
+   "title": "Geothermal Well",
+   "description": "A cutaway of the earth shows layers of brown rock, with a blue pipe and an orange pipe reaching down into a glowing hot layer where a Bitcoin symbol shines. On the surface, a small power plant sends up a white plume of steam. Geothermal plants send cold water down one well and bring hot water up another, a steady power source some miners seek out.",
+   "alt": "A cutaway of earth layers with hot and cold wells reaching a glowing Bitcoin symbol",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "home-and-energy",
+    "science-and-space"
+   ],
+   "colors": [
+    "orange",
+    "blue"
+   ],
+   "palette": [
+    "#1E415B",
+    "#574F3A",
+    "#BA6D32",
+    "#933713",
+    "#DCAF7B"
+   ],
+   "page": "https://satsmith.github.io/avatars/geothermal-well/",
+   "svg": "https://satsmith.github.io/avatars/svg/geothermal-well-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/geothermal-well-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/geothermal-well-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Geothermal Well” avatar by SatSmith — https://satsmith.github.io/avatars/geothermal-well/ — CC BY 4.0"
+  },
+  {
+   "slug": "gold-mine-cart",
+   "title": "Gold Mine Cart",
+   "description": "A riveted mine cart sits on narrow rails at the mouth of a timber-framed tunnel, heaped with gold nuggets and topped by a glowing Bitcoin coin. The idea of mining comes from this picture: the Bitcoin white paper compares adding new coins to gold miners spending resources to bring gold into circulation.",
+   "alt": "A riveted mine cart heaped with gold ore and topped by a Bitcoin coin",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "mining-hardware",
+    "money-and-markets"
+   ],
+   "colors": [
+    "orange",
+    "dark"
+   ],
+   "palette": [
+    "#A24F18",
+    "#351A0B",
+    "#623718",
+    "#8A3C18",
+    "#CE7E31"
+   ],
+   "page": "https://satsmith.github.io/avatars/gold-mine-cart/",
+   "svg": "https://satsmith.github.io/avatars/svg/gold-mine-cart-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/gold-mine-cart-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/gold-mine-cart-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Gold Mine Cart” avatar by SatSmith — https://satsmith.github.io/avatars/gold-mine-cart/ — CC BY 4.0"
+  },
+  {
+   "slug": "pixel-hammer",
+   "title": "Pixel Hammer",
+   "description": "A hammer is drawn in chunky square pixels, with a pale gray head, a stepped brown handle and a few orange sparks, on deep purple. Every block sits on a strict grid, the way sprites were drawn for early home computers and game consoles. Free of coin symbols, it suits a Discord server or a game project.",
+   "alt": "A pixel-art hammer with a gray head, brown handle and orange sparks on purple",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "forge-and-tools",
+    "retro-tech",
+    "art-styles"
+   ],
+   "colors": [
+    "purple",
+    "dark"
+   ],
+   "palette": [
+    "#1B1430",
+    "#DBE0E7",
+    "#B0641F",
+    "#D1AE86"
+   ],
+   "page": "https://satsmith.github.io/avatars/pixel-hammer/",
+   "svg": "https://satsmith.github.io/avatars/svg/pixel-hammer-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/pixel-hammer-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/pixel-hammer-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Pixel Hammer” avatar by SatSmith — https://satsmith.github.io/avatars/pixel-hammer/ — CC BY 4.0"
+  },
+  {
+   "slug": "quantum-s-gate",
+   "title": "Quantum S Gate",
+   "description": "A quantum circuit is drawn in bold black on cream ruled paper: three wires, a controlled-NOT gate, a measurement box and a big orange S gate controlled by a Bitcoin coin. The S gate is a real quantum operation that shifts a qubit's phase by a quarter turn. Anyone can wear it as an S for sats, or for Satoshi.",
+   "alt": "A quantum circuit on cream paper with an orange S gate and a Bitcoin coin",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "science-and-space",
+    "monograms"
+   ],
+   "colors": [
+    "cream",
+    "orange"
+   ],
+   "palette": [
+    "#F4EEE2",
+    "#9A7B54"
+   ],
+   "page": "https://satsmith.github.io/avatars/quantum-s-gate/",
+   "svg": "https://satsmith.github.io/avatars/svg/quantum-s-gate-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/quantum-s-gate-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/quantum-s-gate-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Quantum S Gate” avatar by SatSmith — https://satsmith.github.io/avatars/quantum-s-gate/ — CC BY 4.0"
+  },
+  {
+   "slug": "bubble-chamber-s",
+   "title": "Bubble Chamber S",
+   "description": "Two glowing dotted spirals, one orange and one pale gold, curl away from a small Bitcoin coin and together form an S on a dark field of faint tracks. In a bubble chamber, charged particles leave trails of tiny bubbles, and a magnetic field bends a particle pair into spirals that turn opposite ways. Read it as an S for sats, or for Satoshi.",
+   "alt": "Two dotted spirals curl from a small Bitcoin coin to form a glowing S",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "science-and-space",
+    "monograms"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#1A2433",
+    "#070E19",
+    "#91764D"
+   ],
+   "page": "https://satsmith.github.io/avatars/bubble-chamber-s/",
+   "svg": "https://satsmith.github.io/avatars/svg/bubble-chamber-s-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/bubble-chamber-s-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/bubble-chamber-s-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Bubble Chamber S” avatar by SatSmith — https://satsmith.github.io/avatars/bubble-chamber-s/ — CC BY 4.0"
+  },
+  {
+   "slug": "ticker-tape-machine",
+   "title": "Ticker Tape Machine",
+   "description": "Under a glass bell jar on a wooden base stands a brass stock ticker with two gears, an orange Bitcoin coin for a type wheel and paper tape curling out. Early stock tickers printed prices character by character onto narrow paper tape, were often kept under glass domes, and took their name from their ticking sound.",
+   "alt": "A brass ticker under a glass bell jar, with a Bitcoin coin and paper tape",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "money-and-markets",
+    "retro-tech"
+   ],
+   "colors": [
+    "green",
+    "gold"
+   ],
+   "palette": [
+    "#0E3F2E",
+    "#295C47",
+    "#D4BA82",
+    "#5B7C5C"
+   ],
+   "page": "https://satsmith.github.io/avatars/ticker-tape-machine/",
+   "svg": "https://satsmith.github.io/avatars/svg/ticker-tape-machine-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/ticker-tape-machine-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/ticker-tape-machine-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Ticker Tape Machine” avatar by SatSmith — https://satsmith.github.io/avatars/ticker-tape-machine/ — CC BY 4.0"
+  },
+  {
+   "slug": "merge-commit-graph",
+   "title": "Merge Commit Graph",
+   "description": "On dark navy, an orange line of three commits runs to the right while a purple branch with two commits arcs over it, and both end in a large orange Bitcoin coin. It is drawn like the branch graph in a project's commit history, where the last dot is the merge that brings the work back together.",
+   "alt": "An orange line of commits and a purple branch merging into a Bitcoin coin",
+   "chain": "bitcoin",
+   "collections": [
+    "bitcoin",
+    "code-and-terminal"
+   ],
+   "colors": [
+    "dark",
+    "orange"
+   ],
+   "palette": [
+    "#13172E",
+    "#EE9B4B",
+    "#56406F"
+   ],
+   "page": "https://satsmith.github.io/avatars/merge-commit-graph/",
+   "svg": "https://satsmith.github.io/avatars/svg/merge-commit-graph-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/merge-commit-graph-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/merge-commit-graph-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Merge Commit Graph” avatar by SatSmith — https://satsmith.github.io/avatars/merge-commit-graph/ — CC BY 4.0"
+  },
+  {
+   "slug": "plain-text-key",
+   "title": "Plain Text Key",
+   "description": "A black key is made of neat character blocks, like letters on a terminal, on cream paper. Two short dashed lines sit above and below it, and an orange cursor waits at the end of the lower one. Cypherpunks swapped public keys as plain text framed by rows of dashes, easy to paste into any email.",
+   "alt": "A black key made of blocky text characters on cream, with a small orange cursor",
+   "chain": "any",
+   "collections": [
+    "any-chain",
+    "code-and-terminal",
+    "retro-tech"
+   ],
+   "colors": [
+    "cream"
+   ],
+   "palette": [
+    "#F1EDE2",
+    "#807B72"
+   ],
+   "page": "https://satsmith.github.io/avatars/plain-text-key/",
+   "svg": "https://satsmith.github.io/avatars/svg/plain-text-key-avatar.svg",
+   "png_1024": "https://satsmith.github.io/avatars/png/1024/plain-text-key-avatar.png",
+   "png_512": "https://satsmith.github.io/avatars/png/512/plain-text-key-avatar.png",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "“Plain Text Key” avatar by SatSmith — https://satsmith.github.io/avatars/plain-text-key/ — CC BY 4.0"
+  }
+ ]
+}
