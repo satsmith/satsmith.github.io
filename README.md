@@ -16,5 +16,5 @@ Live at **https://satsmith.github.io**
 
 The built website: plain HTML, CSS and a little JavaScript, served by GitHub Pages. It loads nothing from other servers.
 
-- Website code: [MIT License](LICENSE.txt)
+- Code of the avatar pages: MIT, see `LICENSE.txt`. Pictures, films, 3D models, games and texts: © 2026 SatSmith, all rights reserved, https://satsmith.pages.dev/rights/
 - Avatar designs in `avatars/`: [CC BY 4.0](avatars/LICENSE.md)

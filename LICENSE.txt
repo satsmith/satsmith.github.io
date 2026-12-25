@@ -1,3 +1,6 @@
+This licence covers the code of the avatar pages (/avatars/ and /license/), and nothing else on this site.
+The avatars: CC BY 4.0, see /license/. Pictures, films, 3D models, games and texts: © 2026 SatSmith, all rights reserved, see https://satsmith.pages.dev/rights/
+
 MIT License
 
 Copyright (c) SatSmith

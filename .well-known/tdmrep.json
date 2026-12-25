@@ -1,0 +1,11 @@
+[
+ {
+  "location": "/",
+  "tdm-reservation": 1,
+  "tdm-policy": "https://satsmith.pages.dev/ai-agents/"
+ },
+ {
+  "location": "/avatars/*",
+  "tdm-reservation": 0
+ }
+]
