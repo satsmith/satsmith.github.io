@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="version" content="2026-12-25-cwkrhsxp">
+<meta name="version" content="2026-12-25-wdkfhsfk">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; manifest-src 'self'">
 <title>601a or Bitaxe not hashing? Read the display first</title>
@@ -111,7 +111,7 @@
 <p>The three pictures and the numbers are from the 601a with 12 V. Older versions of ESP-Miner say “Chip count 0” as well. The newest one says “ASIC”, a number and “not found”. A Bitaxe Gamma 601 has the same mining chip, but it runs on 5 V and its test points have other places.</p>
 
 <h2 id="when-do-i-need-a-new">When do I need a new chip?</h2>
-<p>Last. When 1 to 6 are right, the question arrives at TP18 and TP19 stays silent, then it is the joints or the chip. The part is a <a href="https://ustarminer.github.io/parts/bm1370/">BM1370BC</a>. It has bare silicon on top and its contacts below, so it comes off only with heat from below or hot air. Order it when you have measured, not before: most of the causes above cost less.</p>
+<p>Last. When 1 to 6 are right, the question arrives at TP18 and TP19 stays silent, then it is the joints or the chip. The part is a BM1370BC. It has bare silicon on top and its contacts below, so it comes off only with heat from below or hot air. Order it when you have measured, not before: most of the causes above cost less.</p>
 <h2 id="sources">Sources</h2><ul class="sources"><li><a href="https://github.com/ustarminer/StarMiner/blob/1a870086517357438dec3bd80d4c9727fc6f7ebc/main/power/asic_init.c">Firmware of the 601a: start of the mining chip</a>, read in <time datetime="2026-12">December 2026</time></li><li><a href="https://github.com/ustarminer/StarMiner/blob/1a870086517357438dec3bd80d4c9727fc6f7ebc/main/runtime_error.c">Firmware of the 601a: the numbers behind E:</a>, read in <time datetime="2026-12">December 2026</time></li><li><a href="https://github.com/ustarminer/StarMiner/blob/1a870086517357438dec3bd80d4c9727fc6f7ebc/main/tasks/hashrate_monitor_task.c">Firmware of the 601a: how the hash rate is counted</a>, read in <time datetime="2026-12">December 2026</time></li><li><a href="https://github.com/ustarminer/StarMiner-hardware/tree/99ccfa7d7cf59cb9910f8c7c7b16dec56c184893/601a-12V/V1.2">Design files of the 601a board V1.2</a>, read in <time datetime="2026-12">December 2026</time></li><li><a href="https://github.com/bitaxeorg/ESP-Miner/blob/a2ea303b1f83fe1b0dead5ea85a140c85031fc42/main/power/asic_init.c">ESP-Miner: start of the mining chip</a>, read in <time datetime="2026-12">December 2026</time></li><li><a href="https://github.com/bitaxeorg/ESP-Miner/blob/a2ea303b1f83fe1b0dead5ea85a140c85031fc42/components/asic/asic_common.c">ESP-Miner: the words "not found"</a>, read in <time datetime="2026-12">December 2026</time></li><li><a href="https://www.ti.com/lit/ds/symlink/tps546d24a.pdf">Data sheet of the power chip TPS546D24A</a>, read in <time datetime="2026-12">December 2026</time></li></ul>
 </div></div>
 
